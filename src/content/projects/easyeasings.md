@@ -1,4 +1,5 @@
 ---
+order: 2
 title: Easy Easings | linear() easing generator & @keyframes editor
 description: Make custom non-cubic-bezier easing functions using the linear() easing function or @keyframes and animations with this online css code generator developer tool, like elastic and bounce easings.
 name: Easy Easings

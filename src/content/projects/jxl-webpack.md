@@ -1,4 +1,5 @@
 ---
+order: 13
 title: Next-gen images webpack plugin
 description: Plugin for webpack that converts your images to next gen image formats (JPEG-XL, AVIF, WebP) and puts them in a picture element with fallback to a well supported format (JPEG, PNG or GIF).
 name: Next-gen images webpack plugin

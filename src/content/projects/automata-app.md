@@ -1,4 +1,5 @@
 ---
+order: 17
 title: Automata App | University project
 description: University project about automatas, they work similar to regex.
 name: Automata App

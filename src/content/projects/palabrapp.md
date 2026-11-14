@@ -1,4 +1,5 @@
 ---
+order: 18
 title: PalabrApp | University project
 description: Small app for education. Spanish language students use it to track their vocabulary.
 name: PalabrApp
