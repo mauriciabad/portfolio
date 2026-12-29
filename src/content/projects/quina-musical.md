@@ -5,7 +5,7 @@ description: "Live app for musical bingo: big-screen and mobile views with real-
 name: Quina Musical
 shortName: Quina Musical
 addShortcut: true
-url: https://quina.barrakudesbegur.org
+url: https://github.com/barrakudesbegur/quina-musical
 sourceCode: https://github.com/barrakudesbegur/quina-musical
 maskableIcon: /apps/quina-musical/maskable-icon.png
 ---
