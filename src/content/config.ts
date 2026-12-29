@@ -14,7 +14,6 @@ const projectsCollection = defineCollection({
     maskableIcon: z.string().optional(),
 
     addShortcut: z.boolean(),
-    featured: z.boolean().optional(),
   }),
 })
 

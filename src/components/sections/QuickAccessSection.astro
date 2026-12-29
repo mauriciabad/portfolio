@@ -1,7 +1,6 @@
 ---
 import type { CollectionEntry } from "astro:content"
 import AppShortcut from "../AppShortcut.astro"
-import FeaturedProject from "../FeaturedProject.astro"
 
 interface Props {
   projects: CollectionEntry<"projects">[]
@@ -42,24 +41,28 @@ const { main: mainProjects, other: otherProjects } = projects.reduce(
   </span>
   <span class="block text-base font-semibold text-gray-500">to my apps</span>
 </h2>
-<ul class="flex flex-wrap justify-center gap-2 xs:gap-4">
+<ul
+  class="flex flex-wrap justify-center gap-2 xs:gap-4 [&>*]:min-w-32 [&>*]:max-w-64 [&>*]:flex-1 [@media(width>=425px)]:[&>*]:min-w-48"
+>
   {
-    [...mainProjects, ...otherProjects].map(({ data }) => {
-      const type = data.addShortcut ? "main" : "extra"
-      return data.featured ? (
-        <li class="w-full @container" data-type={type}>
-          <FeaturedProject project={data} />
-        </li>
-      ) : (
-        <AppShortcut
-          class="min-w-32 max-w-64 flex-1 [@media(width>=425px)]:min-w-48"
-          icon={data.maskableIcon}
-          title={data.shortName}
-          url={data.url}
-          data-type={type}
-        />
-      )
-    })
+    mainProjects.map((project) => (
+      <AppShortcut
+        icon={project.data.maskableIcon}
+        title={project.data.shortName}
+        url={project.data.url}
+        data-type="main"
+      />
+    ))
+  }
+  {
+    otherProjects.map((project) => (
+      <AppShortcut
+        icon={project.data.maskableIcon}
+        title={project.data.shortName}
+        url={project.data.url}
+        data-type="extra"
+      />
+    ))
   }
 </ul>
 <div class="mt-4 flex justify-center">

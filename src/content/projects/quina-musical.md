@@ -1,11 +1,10 @@
 ---
 order: 11
 title: Quina Musical | Musical bingo for Barrakudes Begur
-description: "One Mac mixes songs and checks paper cards at Begur’s music bingo night."
+description: "Live app for musical bingo: big-screen and mobile views with real-time updates, plus an admin panel to pick songs and check cards."
 name: Quina Musical
 shortName: Quina Musical
 addShortcut: true
-featured: true
 url: https://quina.barrakudesbegur.org
 sourceCode: https://github.com/barrakudesbegur/quina-musical
 maskableIcon: /apps/quina-musical/maskable-icon.png
